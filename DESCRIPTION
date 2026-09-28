@@ -1,14 +1,22 @@
 Package: apifetch
 Type: Package
 Title: Token-Authenticated REST API Retrieval Toolkit
-Version: 0.1.0
-Date: 2026-06-26
+Version: 0.2.0
+Date: 2026-09-28
 Authors@R: c(
-    person("André", "Leite", email = "leite@castlab.org", role = c("aut", "cre")),
-    person("Hugo", "Vasconcelos", email = "hugo.vasconcelos@ufpe.br", role = "aut"),
-    person("Diogo", "Bezerra", email = "diogo.bezerra@ufpe.br", role = "aut"),
-    person("Marcos", "Wasilew", email = "marcos.wasilew@gmail.com", role = "aut"),
-    person("Carlos", "Amorin", email = "carlos.agaf@ufpe.br", role = "aut"))
+    person("André", "Leite", email = "leite@castlab.org", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-4718-9766")),
+    person("Hugo", "Vasconcelos", email = "hugo.vasconcelos@ufpe.br", role = "aut",
+           comment = c(ORCID = "0000-0001-6249-0920")),
+    person("Diogo", "Bezerra", email = "diogo.bezerra@ufpe.br", role = "aut",
+           comment = c(ORCID = "0000-0002-1216-8674")),
+    person("Marcos", "Wasiliew", email = "marcos.wasiliew@gmail.com", role = "aut",
+           comment = c(ORCID = "0009-0004-4694-3159")),
+    person("Carlos", "Amorim", email = "carlos.agaf@ufpe.br", role = "aut",
+           comment = c(ORCID = "0000-0001-6315-8305")),
+    person("Júlia", "Nascimento Barreto",
+           email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
+           comment = c(ORCID = "0009-0004-2851-7770")))
 Description: A small, dependency-light toolkit for talking to token-authenticated
     REST APIs. It manages authentication tokens in process environment variables
     (never written to disk), builds requests with configurable authentication and
@@ -19,7 +27,7 @@ Description: A small, dependency-light toolkit for talking to token-authenticate
 License: MIT + file LICENSE
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
-Imports: cli, dplyr, httr2, stats, tibble, utils
+Imports: cli, dplyr, httr2 (>= 1.0.0), stats, tibble, utils
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 Config/testthat/edition: 3
 VignetteBuilder: knitr
@@ -28,12 +36,14 @@ URL: https://github.com/StrategicProjects/apifetch,
 BugReports: https://github.com/StrategicProjects/apifetch/issues
 Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-06-26 19:37:47 UTC; leite
-Author: André Leite [aut, cre],
-  Hugo Vasconcelos [aut],
-  Diogo Bezerra [aut],
-  Marcos Wasilew [aut],
-  Carlos Amorin [aut]
+Packaged: 2026-09-28 20:46:03 UTC; leite
+Author: André Leite [aut, cre] (ORCID: <https://orcid.org/0000-0002-4718-9766>),
+  Hugo Vasconcelos [aut] (ORCID: <https://orcid.org/0000-0001-6249-0920>),
+  Diogo Bezerra [aut] (ORCID: <https://orcid.org/0000-0002-1216-8674>),
+  Marcos Wasiliew [aut] (ORCID: <https://orcid.org/0009-0004-4694-3159>),
+  Carlos Amorim [aut] (ORCID: <https://orcid.org/0000-0001-6315-8305>),
+  Júlia Nascimento Barreto [aut] (ORCID:
+    <https://orcid.org/0009-0004-2851-7770>)
 Maintainer: André Leite <leite@castlab.org>
 Repository: CRAN
-Date/Publication: 2026-07-02 18:40:19 UTC
+Date/Publication: 2026-09-28 23:40:02 UTC
